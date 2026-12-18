@@ -1,2 +1,2 @@
-# TCC-Index-Stripper-Brazil
+# TCC
 Trabalho de conclusão de curso, investigação econométrica. 
