@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rcheck/
+renv/library/
+renv/python/
+.Renviron
+.DS_Store
+Thumbs.db
